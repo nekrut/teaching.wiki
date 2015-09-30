@@ -28,7 +28,7 @@ Year | Publication
 ### Homework
 Read Maxam/Gilbert and Sanger papers on DNA sequencing. Briefly explain the two methods and contrast their advantages/disadvantages (do not copy your answers from Wikipedia or any other web location!).
 
-## Human Genome Project | [Video](https://vimeo.com/138127725) | [Slides](https://speakerdeck.com/nekrut/topic-2-bmmb554#)
+## 2: Human Genome Project | [Video](https://vimeo.com/138127725) | [Slides](https://speakerdeck.com/nekrut/topic-2-bmmb554#)
 
 ### Reading
 Year | Publication
@@ -39,3 +39,6 @@ Year | Publication
 2001 | [Human Genome (Public Effort) - Lander et al.](http://www.nature.com/nature/journal/v409/n6822/pdf/409860a0.pdf)
 2001 | [Human Genome (Celera) - Venter et al.](http://www.sciencemag.org/content/291/5507/1304.short)
 2015 | [Mike Schatz (CSHL) assembly slides](http://schatzlab.cshl.edu/presentations/)
+
+### Homework
+Read [Lander et al.](http://www.nature.com/nature/journal/v409/n6822/pdf/409860a0.pdf) Human Genome Paper (it is a great paper to read and we will soon have more interactive homeworks). In one page or less describe the most suprising aspect of the paper from your perspective.
