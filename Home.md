@@ -8,12 +8,9 @@ Each lecture will have a homework. Some will ask you to read a paper and answer 
 
 ## Instructors and Coordinates
 
-Instructor                   | Teaching Assistant
------------------------------|-------------------
-Anton Nekrutenko             |Boris Rebolledo Jaramillo
-Penn State                   |Penn State
-BMB                          | IBIOS
-Wartik 505B                  |Wartik 505
-University Park, PA, 16803   |University Park, PA, 16803
-aun1@psu.edu                 |ber5099@psu.edu
+Instructor  | Teaching Assistant
+:-----------|:--------
+**Anton Nekrutenko**, Wartik 505B, aun1@psu.edu | **Boris Rebolledo Jaramillo**, Wartik 505, ber5099@psu.edu 
 
+# Topics
+## 1: From Mendel to Sanger: Origins of Classical and Molecular Genetics |[Video](https://vimeo.com/137515076)|[Slides](https://speakerdeck.com/nekrut/topic-1-bmmb554#)|
