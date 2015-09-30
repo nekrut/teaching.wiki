@@ -16,11 +16,14 @@ Instructor  | Teaching Assistant
 ## 1: From Mendel to Sanger: Origins of Classical and Molecular Genetics | [Video](https://vimeo.com/137515076) | [Slides](https://speakerdeck.com/nekrut/topic-1-bmmb554#)
 ### Reading 
 
-year | publication
-----:|------------
+Year | Publication
+----:|:------------
 1965 | [A history of genetics](http://www.amazon.com/A-History-Genetics-A-H-Sturtevant/dp/0879696079)
 1972 | [Engineering a cross-species hybrid - Jackson, Symons, Berg](http://www.pnas.org/content/69/10/2904.long)
 1977 | [DNA sequencing - Sanger](http://www.pnas.org/content/74/12/5463.abstract)
 1977 | [DNA sequencing - Maxam, Gilbert](http://www.pnas.org/content/74/2/560.abstract)
 1991 | [The Cartoon guide to Genetics](http://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Dstripbooks&field-keywords=cartoon+guide+to+genetics)
 1993 | [PCR - Mullis](http://www.nobelprize.org/nobel_prizes/chemistry/laureates/1993/)
+
+### Homework
+Read Maxam/Gilbert and Sanger papers on DNA sequencing. Briefly explain the two methods and contrast their advantages/disadvantages (do not copy your answers from Wikipedia or any other web location!).
