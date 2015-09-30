@@ -44,3 +44,15 @@ Year | Publication
 Read [Lander et al.](http://www.nature.com/nature/journal/v409/n6822/pdf/409860a0.pdf) Human Genome Paper (it is a great paper to read and we will soon have more interactive homeworks). In one page or less describe the most suprising aspect of the paper from your perspective.
 
 ## 3: 454 sequencing: Chemistry and Molecular Biology | [Video](https://vimeo.com/121286060) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-454#)
+
+### Reading
+Year | Publication
+----:|:------------
+2001 | [Overview of pyrosequencing methodology - Ronaghi](http://genome.cshlp.org/content/11/1/3)
+2005 | [Description of 454 process - Margulies et al.](http://www.nature.com/nature/journal/v437/n7057/pdf/nature03959.pdf)
+2007 | [History of pyrosequencing - Pål Nyrén](http://link.springer.com/protocol/10.1385/1-59745-377-3:1)
+2007 | [Errors in 454 data - Huse et al. ](http://genomebiology.com/content/pdf/gb-2007-8-7-r143.pdf)
+2010 | [Properties of 454 data - Balzer et al.](http://bioinformatics.oxfordjournals.org/content/26/18/i420.full.pdf+html)
+
+### Homework
+TBA
