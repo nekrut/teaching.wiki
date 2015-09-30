@@ -42,3 +42,5 @@ Year | Publication
 
 ### Homework
 Read [Lander et al.](http://www.nature.com/nature/journal/v409/n6822/pdf/409860a0.pdf) Human Genome Paper (it is a great paper to read and we will soon have more interactive homeworks). In one page or less describe the most suprising aspect of the paper from your perspective.
+
+## 3: 454 sequencing: Chemistry and Molecular Biology | [Video](https://vimeo.com/121286060) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-454#)
