@@ -27,3 +27,15 @@ Year | Publication
 
 ### Homework
 Read Maxam/Gilbert and Sanger papers on DNA sequencing. Briefly explain the two methods and contrast their advantages/disadvantages (do not copy your answers from Wikipedia or any other web location!).
+
+## Human Genome Project | [Video](https://vimeo.com/138127725) | [Slides](https://speakerdeck.com/nekrut/topic-2-bmmb554#)
+
+### Reading
+Year | Publication
+----:|:------------
+2000 | [Drosophila genome - Adams et al.](http://www.sciencemag.org/content/287/5461/2185.short)
+2001 | [Assembling Puzzles from Preassembled Blocks - Pevzner](http://genome.cshlp.org/content/11/9/1461.full)
+2001 | [GigAssembler - Kent, Haussler](http://genome.cshlp.org/content/11/9/1541.full)
+2001 | [Human Genome (Public Effort) - Lander et al.](http://www.nature.com/nature/journal/v409/n6822/pdf/409860a0.pdf)
+2001 | [Human Genome (Celera) - Venter et al.](http://www.sciencemag.org/content/291/5507/1304.short)
+2015 | [Mike Schatz (CSHL) assembly slides](http://schatzlab.cshl.edu/presentations/)
