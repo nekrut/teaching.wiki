@@ -55,4 +55,4 @@ Year | Publication
 2010 | [Properties of 454 data - Balzer et al.](http://bioinformatics.oxfordjournals.org/content/26/18/i420.full.pdf+html)
 
 ### Homework
-TBA
+Provide the sequence described by [this flowgram] (http://www.bx.psu.edu/~boris/bmmb554/flowgram-homework.pdf). Hint: the sequence is between 30 and 80 nucleotides long. Contact Boris if you have any questions.
