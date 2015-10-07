@@ -56,3 +56,16 @@ Year | Publication
 
 ### Homework
 Provide the sequence described by [this flowgram](http://www.bx.psu.edu/~boris/bmmb554/flowgram-homework.pdf). Hint: the sequence is between 30 and 80 nucleotides long. Contact Boris if you have any questions.
+
+## 4: Illumina sequencing: Chemistry and Molecular Biology | [Video](https://vimeo.com/121178846) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-illumina#) 
+
+### Reading
+Year | Publication
+----:|:------------
+2008 | [Human genome sequencing on Illumina - Bentley et al.](http://www.nature.com/nature/journal/v456/n7218/pdf/nature07517.pdf)
+2010 | [Data quality 1 - Nakamura et al.](http://nar.oxfordjournals.org/content/39/13/e90.full-text-lowres.pdf)
+2011 | [Data quality 2 - Minoche et al.](http://genomebiology.com/content/pdf/gb-2011-12-11-r112.pdf)
+2011 | [Illumina pitfalls](http://www.biomedcentral.com/content/pdf/1471-2164-12-382.pdf)
+
+### Homework 
+**TBA**
