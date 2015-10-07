@@ -68,4 +68,4 @@ Year | Publication
 2011 | [Illumina pitfalls - Kircher et al.](http://www.biomedcentral.com/content/pdf/1471-2164-12-382.pdf)
 
 ### Homework 
-**TBA**
+Contrast 454 and Illumina sequencing technologies side by side (strategy, chemistry, output, uses, etc.). Additionally, answer the following: Why does Illumina outputs reads of the same length, unlike 454?
