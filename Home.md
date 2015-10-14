@@ -69,3 +69,19 @@ Year | Publication
 
 ### Homework 
 **Contrast 454 and Illumina sequencing technologies side by side** (strategy, chemistry, output, uses, etc.). **Additionally**, answer the following: **Why does Illumina output reads of the same length, unlike 454?**
+
+## 5: PacBio Single Molecule Sequencing | [Video](https://vimeo.com/121267426) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-pacific-biosceinces#) 
+
+### Reading
+Year | Publication
+----:|:------------
+2003 | [Single Molecule Analaysis at High Concentration - Levene et al.](http://www.sciencemag.org/content/299/5607/682.full.pdf)
+2008 | [ZMW nanostructures - Korlach et al.](http://www.pnas.org/content/105/4/1176.full)
+2009 | [Real Time Sequencing with PacBio - Eid et al.](http://www.sciencemag.org/content/323/5910/133.full)
+2010 | [Modification detection with PacBio - Flusberg et al.](http://www.nature.com/nmeth/journal/v7/n6/pdf/nmeth.1459.pdf)
+2012 | [Error correction of PacBio reads - Koren et al.](http://www.nature.com/nbt/journal/v30/n7/pdf/nbt.2280.pdf)
+2014 | [Transcriptome with PacBio - Taligner et al.](http://www.pnas.org/cgi/doi/10.1073/pnas.1400447111)
+2015 | [Resolving complex regions in Human genomes with PacBio - Chaisson et al.](http://dx.doi.org/10.1038/nature13907)
+
+### Homework 
+In addition to sequence data (e.g., the succession of As, Gs, Ts, and Cs) what other information can be obtained from a PacBio run (:information_source: use [Flusberg et al. 2010](http://www.nature.com/nmeth/journal/v7/n6/pdf/nmeth.1459.pdf) article to answer this question).
