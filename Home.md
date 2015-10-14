@@ -86,4 +86,4 @@ Year | Publication | :heavy_exclamation_mark:
 `The` :heavy_exclamation_mark: `sign means that you **really** need to read this paper!`
 
 ### Homework 
-In addition to sequence data (e.g., the succession of As, Gs, Ts, and Cs) what other information can be obtained from a PacBio run (:information_source: use [Flusberg et al. 2010](http://www.nature.com/nmeth/journal/v7/n6/pdf/nmeth.1459.pdf) article to answer this question).
+In addition to sequence data (e.g., the succession of `A`s, `G`s, `T`s, and `C`s), what other information can be obtained from a PacBio run (:information_source: use [Flusberg et al. 2010](http://www.nature.com/nmeth/journal/v7/n6/pdf/nmeth.1459.pdf) article to answer this question).
