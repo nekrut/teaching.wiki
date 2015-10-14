@@ -83,7 +83,7 @@ Year | Publication | :heavy_exclamation_mark:
 2014 | [Transcriptome with PacBio - Taligner et al.](http://www.pnas.org/cgi/doi/10.1073/pnas.1400447111) | :heavy_exclamation_mark:
 2015 | [Resolving complex regions in Human genomes with PacBio - Chaisson et al.](http://dx.doi.org/10.1038/nature13907) |
 
-###### :heavy_exclamation_mark: means that you **really** need to read this paper!
+###### The :heavy_exclamation_mark: sign means that you **really** need to read this paper!
 
 ### Homework 
 In addition to sequence data (e.g., the succession of As, Gs, Ts, and Cs) what other information can be obtained from a PacBio run (:information_source: use [Flusberg et al. 2010](http://www.nature.com/nmeth/journal/v7/n6/pdf/nmeth.1459.pdf) article to answer this question).
