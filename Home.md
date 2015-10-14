@@ -73,7 +73,7 @@ Year | Publication
 ## 5: PacBio Single Molecule Sequencing | [Video](https://vimeo.com/121267426) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-pacific-biosceinces#) 
 
 ### Reading
-Year | Publication | Req
+Year | Publication | 
 ----:|:------------|:--
 2003 | [Single Molecule Analaysis at High Concentration - Levene et al.](http://www.sciencemag.org/content/299/5607/682.full.pdf) |
 2008 | [ZMW nanostructures - Korlach et al.](http://www.pnas.org/content/105/4/1176.full) |
