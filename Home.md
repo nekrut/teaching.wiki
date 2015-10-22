@@ -87,3 +87,11 @@ Year | Publication | :heavy_exclamation_mark:
 
 ### Homework 
 In addition to sequence data (e.g., the succession of `A`s, `G`s, `T`s, and `C`s), what other information can be obtained from a PacBio run (:information_source: use [Flusberg et al. 2010](http://www.nature.com/nmeth/journal/v7/n6/pdf/nmeth.1459.pdf) article to answer this question).
+
+## 6: Getting your hand dirty 1: Galaxy Basics | [Tutorial](https://github.com/nekrut/galaxy/wiki/Galaxy101-1)
+
+In the past three sections we have learned about basics of the three major commercially available sequencing technologies: 454, Illumina, and PacBio (there are also other exciting developments such as the nanopore sequencing, which we will discuss later). However, so far we were rather theoretical about all these things. In the following sections we will start looking at how these data can be manipulated and analyzed. We will do this using a powerful web-based tool called [**Galaxy**](http://usegalaxy.org). So naturally we should first figure out how to use this system. So instead of giving you a boring video I will point you to a [tutorial](https://github.com/nekrut/galaxy/wiki/Galaxy101-1) you should complete step-by-step.
+
+### Homework
+
+**TBA**
