@@ -94,9 +94,9 @@ In the past three sections we have learned about basics of the three major comme
 
 ## 7: Getting your hands dirty 2: Galaxy Basics | [Tutorial](https://github.com/nekrut/galaxy/wiki/Galaxy101-2)
 
-This week I will need you finish the comprehensive Galaxy Tutorial. Next week we will start with the first application of Galaxy to real data analysis, which you all will complete: variant discovery in the human genome. 
+This week I will need you to finish the comprehensive Galaxy Tutorial. Next week we will start with the first application of Galaxy to real data analysis, which you all will complete: variant discovery in the human genome. 
 
-### Homework
+### Homework :exclamation: 
 
 Complete both (last week's and this week's tutorials). Submit URLs of complete histories as your homework. To be specific, after you complete a Galaxy tutorial do this:
 - click the cog icon above the history pane
