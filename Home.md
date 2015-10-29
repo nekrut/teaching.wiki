@@ -92,6 +92,14 @@ In addition to sequence data (e.g., the succession of `A`s, `G`s, `T`s, and `C`s
 
 In the past three sections we have learned about basics of the three major commercially available sequencing technologies: 454, Illumina, and PacBio (there are also other exciting developments such as the nanopore sequencing, which we will discuss later). However, so far we were rather theoretical about all these things. In the following sections we will start looking at how these data can be manipulated and analyzed. We will do this using a powerful web-based tool called [**Galaxy**](http://usegalaxy.org). So naturally we should first figure out how to use this system. So instead of giving you a boring video I will point you to a [tutorial](https://github.com/nekrut/galaxy/wiki/Galaxy101-1) you should complete step-by-step.
 
+## 7: Getting your hand dirty 2: Galaxy Basics | [Tutorial](https://github.com/nekrut/galaxy/wiki/Galaxy101-2)
+
+This week I will need you finish the comprehensive Galaxy Tutorial. Next week we will start with the first application of Galaxy to real data analysis, which you all will complete: variant discovery in the human genome. 
+
 ### Homework
 
-**TBA**
+Complete both (last week's and this week's tutorials). Submit URLs of complete histories as your homework. To be specific, after you complete a Galaxy tutorial do this:
+- click the cog icon above the history pane
+- select `share or publish`
+- in the center pane of the interface click `Make history accessible via Link`. This would display a URL (link; e.g., something like ` https://usegalaxy.org/u/aun1/h/unnamed-history-7`)
+- submit this address as your homework
