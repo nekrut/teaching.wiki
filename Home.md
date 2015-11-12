@@ -151,6 +151,12 @@ Mappers usually compare reads against a reference sequence that has been transfo
 
 ![](https://galaxyproject.org/ngs101/cached_genome.png)
 
+9.2. What if pre-computed index does not exist? | [Video](https://vimeo.com/123108417) | [History](https://test.galaxyproject.org/u/anton/h/my-genome)
+
+If Galaxy does not have a genome you need to map against, you can upload your genome sequence as a FASTA file and use it in the mapper directly as shown on the right (**Load reference genome** is set to `History`). In this case Galaxy will first create an index from this dataset and then run mapping analysis against it:
+
+![](https://galaxyproject.org/ngs101/uploaded_genome.png)
+
 ## 9. Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
 ### Reading
