@@ -122,8 +122,8 @@ One of the first steps in the analysis of NGS data is seeing how good the data a
 
  1 | Img
 --:|:---
-A  | ![](https://galaxyproject.org/ngs101/good_fq.png)
-B  | ![](https://galaxyproject.org/ngs101/bad_fq.png)
+![](https://galaxyproject.org/ngs101/bad_fq.png) | ![](https://galaxyproject.org/ngs101/good_fq.png)
+
 
 
 ## 9: Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
