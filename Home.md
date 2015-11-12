@@ -111,5 +111,5 @@ Year | Publication | :heavy_exclamation_mark:
 ----:|:------------|:--
 2009 | [Human genetic variation and its contribution to complex traits - Frazer et al.] (http://www.nature.com/nrg/journal/v10/n4/pdf/nrg2554.pdf) |
 2011 | [Exome sequencing as a tool for Mendelian disease gene discover - Bamshad et al.] (http://www.nature.com/nrg/journal/v12/n11/pdf/nrg3031.pdf) |
-2011 | [Genotype and SNP calling from NGS data - Nielsen et al.] | :heavy_exclamation_mark:(http://www.nature.com/nrg/journal/v12/n6/pdf/nrg2986.pdf)
+2011 | [Genotype and SNP calling from NGS data - Nielsen et al.] | (http://www.nature.com/nrg/journal/v12/n6/pdf/nrg2986.pdf) | :heavy_exclamation_mark:
 2011 | [Finding disease-causal variants in a wealth of genomic data - Cooper and Shendure] (http://www.nature.com/nrg/journal/v12/n9/pdf/nrg3046.pdf) |
