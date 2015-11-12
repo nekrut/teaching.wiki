@@ -106,6 +106,8 @@ Complete both (last week's and this week's tutorials). Submit URLs of complete h
 
 ## 8. Data manipulation with Galaxy
 
+### 8.1. Getting data in
+
 You can data in Galaxy using one of five ways:
 
  1. [From your local computer](https://vimeo.com/120901536) | This works best for small files.
@@ -113,6 +115,11 @@ You can data in Galaxy using one of five ways:
  3. [From the web](https://vimeo.com/120973708) | Upload from the web works when URL (addresses) of data files are known
  4. [From EBI short read archive)](https://vimeo.com/121187220) | This is the best way to upload published datasets deposited to EBI SRA. The problem is that not all datasets are available from EBI. #5 below explain how to deal with NCBI SRA datasets
  5. [Fooling NCBI SRA to produce fastq on the fly](https://vimeo.com/121190377|Video NGS101-5) | A tricky but reliable way to get few datasets from NCBI SRA
+
+### 8.2. Fastq manipulation and quality control | [Video](https://vimeo.com/123453134|Video NGS101-6) | [History](https://test.galaxyproject.org/u/anton/h/fastqc)
+
+One of the first steps in the analysis of NGS data is seeing how good the data actually is. [FastqQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is a fantastic tool allowing you to gauge the quality of fastq datasets (and deciding whether to blame or not to blame whoever has done sequencing for you). 
+
 
 ## 9: Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
