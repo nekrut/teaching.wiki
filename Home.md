@@ -108,11 +108,11 @@ Complete both (last week's and this week's tutorials). Submit URLs of complete h
 
 You can data in Galaxy using one of five ways:
 
- 1. (From your local computer)[https://vimeo.com/120901536] | This works best for small files.
- 2. (From FTP)[https://vimeo.com/120972739] | The FTP mechanism allows transferring large collections of files. This is the preferred mechanism for uploading large datasets to Galaxy.
- 3. (From the web)[https://vimeo.com/120973708] | Upload from the web works when URL (addresses) of data files are known
- 4. (From EBI short read archive)[https://vimeo.com/121187220] | This is the best way to upload published datasets deposited to EBI SRA. The problem is that not all datasets are available from EBI. #5 below explain how to deal with NCBI SRA datasets
- 5. (Fooling NCBI SRA to produce fastq on the fly)[https://vimeo.com/121190377|Video NGS101-5] | A tricky but reliable way to get few datasets from NCBI SRA
+ 1. [From your local computer](https://vimeo.com/120901536) | This works best for small files.
+ 2. [From FTP](https://vimeo.com/120972739) | The FTP mechanism allows transferring large collections of files. This is the preferred mechanism for uploading large datasets to Galaxy.
+ 3. [From the web)[https://vimeo.com/120973708) | Upload from the web works when URL (addresses) of data files are known
+ 4. [From EBI short read archive)](https://vimeo.com/121187220) | This is the best way to upload published datasets deposited to EBI SRA. The problem is that not all datasets are available from EBI. #5 below explain how to deal with NCBI SRA datasets
+ 5. [Fooling NCBI SRA to produce fastq on the fly](https://vimeo.com/121190377|Video NGS101-5) | A tricky but reliable way to get few datasets from NCBI SRA
 
 ## 9: Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
