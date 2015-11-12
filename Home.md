@@ -104,7 +104,7 @@ Complete both (last week's and this week's tutorials). Submit URLs of complete h
 - in the center pane of the interface click `Make history accessible via Link`. This would display a URL (link; e.g., something like ` https://usegalaxy.org/u/aun1/h/unnamed-history-7`)
 - submit this address as your homework
 
-## 8. Data manipulation with Galaxy
+## 8. Manipulation of primary sequencing data with Galaxy
 
 ### 8.1. Getting data in
 
@@ -130,7 +130,22 @@ Here you can see FastQC base quality reports (the tools gives you many other typ
 
 [FastQ](http://en.wikipedia.org/wiki/FASTQ_format) is not a very well defined format. In the beginning various manufacturers of sequencing instruments were free to interpret fastq as they saw fit, resulting in a multitude of fastq flavors. This variation stemmed primarily from different ways of encoding quality values as described [here](http://en.wikipedia.org/wiki/FASTQ_format). Today, [fastq Sanger](http://www.ncbi.nlm.nih.gov/pubmed/20015970) version of the format is considered to be the standard form of fastq. Galaxy is using fastq sanger as the only legitimate input for downstream processing tools and provides [a number of utilities for converting fastq files](http://www.ncbi.nlm.nih.gov/pubmed/20562416) into this form (see `NGS: QC and manipulation` section of Galaxy tools). 
 
-## 9: Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
+## 9. Mapping your data
+
+Mapping of NGS reads against reference sequences is one of the key steps of the analysis. Basic understanding of how mapping works is just as important as knowing the effects of temperature and magnesium concentration on PCR reaction performance. Below is a list of key publications highlighting basic principles of current mapping tools:
+
+
+Year | Publication 
+----:|:------------
+2009 | How to map billions of short reads onto genomes? - [Trapnell & Salzberg](http://www.nature.com/nbt/journal/v27/n5/full/nbt0509-455.html)
+2009 | Bowtie 1 - [Langmead et al.](http://genomebiology.com/content/10/3/R25)
+2012 | Bowtie 2 - [Langmead and Salzberg](http://www.nature.com/nmeth/journal/v9/n4/full/nmeth.1923.htm)
+2009 | BWA - [Li and Durbin](http://bioinformatics.oxfordjournals.org/content/25/14/1754.long)
+2010 | BWA - [Li and Durbin](http://bioinformatics.oxfordjournals.org/content/26/5/589)
+2013 | BWA-MEM - [Li](http://arxiv.org/abs/1303.3997)
+2014 | Bioinformatics Algorithms - [Compeau and Pevzner](http://bioinformaticsalgorithms.com)
+
+## 9. Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
 ### Reading
 Year | Publication | :heavy_exclamation_mark:
