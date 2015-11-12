@@ -104,7 +104,17 @@ Complete both (last week's and this week's tutorials). Submit URLs of complete h
 - in the center pane of the interface click `Make history accessible via Link`. This would display a URL (link; e.g., something like ` https://usegalaxy.org/u/aun1/h/unnamed-history-7`)
 - submit this address as your homework
 
-## 8: Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
+## 8. Data manipulation with Galaxy
+
+You can data in Galaxy using one of five ways:
+
+ 1. (From your local computer)[https://vimeo.com/120901536] | This works best for small files.
+ 2. (From FTP)[https://vimeo.com/120972739] | The FTP mechanism allows transferring large collections of files. This is the preferred mechanism for uploading large datasets to Galaxy.
+ 3. (From the web)[https://vimeo.com/120973708] | Upload from the web works when URL (addresses) of data files are known
+ 4. (From EBI short read archive)[https://vimeo.com/121187220] | This is the best way to upload published datasets deposited to EBI SRA. The problem is that not all datasets are available from EBI. #5 below explain how to deal with NCBI SRA datasets
+ 5. (Fooling NCBI SRA to produce fastq on the fly)[https://vimeo.com/121190377|Video NGS101-5] | A tricky but reliable way to get few datasets from NCBI SRA
+
+## 9: Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
 ### Reading
 Year | Publication | :heavy_exclamation_mark:
