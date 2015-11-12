@@ -134,7 +134,6 @@ Here you can see FastQC base quality reports (the tools gives you many other typ
 
 Mapping of NGS reads against reference sequences is one of the key steps of the analysis. Basic understanding of how mapping works is just as important as knowing the effects of temperature and magnesium concentration on PCR reaction performance. Below is a list of key publications highlighting basic principles of current mapping tools:
 
-
 Year | Publication 
 ----:|:------------
 2009 | How to map billions of short reads onto genomes? - [Trapnell & Salzberg](http://www.nature.com/nbt/journal/v27/n5/full/nbt0509-455.html)
@@ -144,6 +143,13 @@ Year | Publication
 2010 | BWA - [Li and Durbin](http://bioinformatics.oxfordjournals.org/content/26/5/589)
 2013 | BWA-MEM - [Li](http://arxiv.org/abs/1303.3997)
 2014 | Bioinformatics Algorithms - [Compeau and Pevzner](http://bioinformaticsalgorithms.com)
+
+### 9.1. Mapping against a pre-computed genome index | [Video](https://vimeo.com/123102338) | [History](https://test.galaxyproject.org/u/anton/h/mapping-wbwa)
+
+Mappers usually compare reads against a reference sequence that has been transformed into a highly accessible data structure called genome index. Such indices should be generated before mapping begins. Galaxy instances typically store indices for a number of publicly available genome builds. For example, the image below shows indices for `hg38` version of the human genome. You can see that there are actually three choices: (1) `hg38`, (2) `hg38 canonical` and (3) `hg38 canonical female`. The `hg38` contains all chromosomes as well as all unplaced contigs. The `hg38 canonical` does not contain unplaced sequences and only consists of chromosomes 1 through 22, X, Y, and mitochondria. The 
+`hg38 canonical female` contains everything from the canonical set with the exception of chromosome Y. 
+
+![](https://galaxyproject.org/ngs101/cached_genome.png)
 
 ## 9. Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
