@@ -151,11 +151,27 @@ Mappers usually compare reads against a reference sequence that has been transfo
 
 ![](https://galaxyproject.org/ngs101/cached_genome.png)
 
-9.2. What if pre-computed index does not exist? | [Video](https://vimeo.com/123108417) | [History](https://test.galaxyproject.org/u/anton/h/my-genome)
+### 9.2. What if pre-computed index does not exist? | [Video](https://vimeo.com/123108417) | [History](https://test.galaxyproject.org/u/anton/h/my-genome)
 
 If Galaxy does not have a genome you need to map against, you can upload your genome sequence as a FASTA file and use it in the mapper directly as shown on the right (**Load reference genome** is set to `History`). In this case Galaxy will first create an index from this dataset and then run mapping analysis against it:
 
 ![](https://galaxyproject.org/ngs101/uploaded_genome.png)
+
+## 10. Understanding and manipulating SAM/BAM datasets
+
+The [SAM/BAM](https://samtools.github.io/hts-specs/SAMv1.pdf) format is an accepted standard for storing aligned reads (it can also store unaligned reads and some mappers such as BWA are accepting unaligned BAM as input). The binary form of the format (BAM) is compact and can be rapidly searched (if indexed). In Galaxy BAM datasets are always indexed (accompanies by a .bai file) and sorted in coordinate order.
+
+### 10.1. Read groups
+
+One of the key features of SAM/BAM format is the ability to label individual reads with readgroup tags. This allows pooling results of multiple experiments into a single BAM dataset. This significantly simplifies downstream logistics: instead of dealing with multiple datasets one can handle just one. Many downstream analysis tools such as variant callers are designed to recognize readgroup data and output results on per-readgroup basis. 
+
+One of the best descriptions of BAM readgroups is on [GATK support site](http://gatkforums.broadinstitute.org/discussion/1317/collected-faqs-about-bam-files). We have gratefully stolen two tables describing the most important readgroup tags -- ID, SM, LB, and PL -- from GATK forum and provide them here:
+
+![](https://galaxyproject.org/ngs101/rg.png)
+
+As further described in the GATK forum:"_A concrete example may be instructive. Suppose I have a trio of samples: MOM, DAD, and KID. Each has two DNA libraries prepared, one with 400 bp inserts and another with 200 bp inserts. Each of these libraries is run on two lanes of an Illumina machine, requiring 3 x 2 x 2 = 12 lanes of data. When the data come off the sequencer, I would create 12 bam files, with the following @RG fields in the header_":
+
+![](https://galaxyproject.org/ngs101/rg_example.png)
 
 ## 9. Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
