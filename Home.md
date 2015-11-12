@@ -120,6 +120,11 @@ You can data in Galaxy using one of five ways:
 
 One of the first steps in the analysis of NGS data is seeing how good the data actually is. [FastqQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is a fantastic tool allowing you to gauge the quality of fastq datasets (and deciding whether to blame or not to blame whoever has done sequencing for you). 
 
+ 1 | Img
+--:|:---
+A  | ![](https://galaxyproject.org/ngs101/good_fq.png)
+B  | ![](https://galaxyproject.org/ngs101/bad_fq.png)
+
 
 ## 9: Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
