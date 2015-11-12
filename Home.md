@@ -120,11 +120,11 @@ You can data in Galaxy using one of five ways:
 
 One of the first steps in the analysis of NGS data is seeing how good the data actually is. [FastqQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is a fantastic tool allowing you to gauge the quality of fastq datasets (and deciding whether to blame or not to blame whoever has done sequencing for you). 
 
- A. Excellent | B. Hmmm..OK
+ A. Excellent | B. Hmmm...OK
 :--|:---
 ![](https://galaxyproject.org/ngs101/good_fq.png) | ![](https://galaxyproject.org/ngs101/bad_fq.png)
 
-
+Here you can see FastQC base quality reports (the tools gives you many other types of data) for two datasets: **A** and **B**. The **A** dataset has long reads (250 bp) and very good quality profile with no qualities dropping below phred value of 30. The **B** dataset is significantly worse with ends of the reads dipping below [phred score](http://www.phrap.com/phred/) of 20. The **B** reads may need to be trimmed for further processing. 
 
 ## 9: Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
