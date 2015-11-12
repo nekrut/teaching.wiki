@@ -173,6 +173,12 @@ As further described in the GATK forum:"_A concrete example may be instructive. 
 
 ![](https://galaxyproject.org/ngs101/rg_example.png)
 
+The [following screencast](https://vimeo.com/123102338#t=1:40) shows how to add readgroups to a BAM dataset in Galaxy using Picard's [AddOrReplaceReadGroups](http://broadinstitute.github.io/picard/command-line-overview.html#AddOrReplaceReadGroups] tool.
+
+### 10.2. BAM manipulation
+
+
+ 
 ## 9. Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
 ### Reading
