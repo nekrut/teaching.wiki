@@ -193,7 +193,15 @@ We support four major toolsets for processing of SAM/BAM datasets:
 
 ## 11. Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
 
-Because of the efforts such as [the 1000 Genomes Project](http://www.1000genomes.org/), variant calling is one of the most developed areas of NGS analysis. Still, if you are interested in reliable finding of genetic variants it pays to understand how these approaches work. Below we provide a sampler of key publications on the subject:
+Because of the efforts such as [the 1000 Genomes Project](http://www.1000genomes.org/), variant calling is one of the most developed areas of NGS analysis. 
+
+| Variant calling |
+|:---------------------------|
+|An outline from [Nielsen et al. 2011](http://www.nature.com/nrg/journal/v12/n6/pdf/nrg2986.pdf) |
+|![](https://galaxyproject.org/ngs101/varinat_calling.png)|
+
+
+Still, if you are interested in reliable finding of genetic variants it pays to understand how these approaches work. Below we provide a sampler of key publications on the subject:
 
 ### Reading
 Year | Publication | :heavy_exclamation_mark:
@@ -213,5 +221,9 @@ Year | Publication | :heavy_exclamation_mark:
 ----:|:------------|:--
 2014 | Maternal age effect and severe germ-line bottleneck in the inheritance of human mitochondrial DNA - [Rebolledo-Jaramillo et al.](http://www.pnas.org/content/111/43/15474.abstract) | :heavy_exclamation_mark:
 2015 | Extensive tissue-related and allele-related mtDNA heteroplasmy suggests positive selection for somatic mutations [Li et al.](http://www.pnas.org/content/112/8/2491.abstract) | 
+
+### 11.2. Visualizing multiple datasets in Integrated Genome Viewer (IGV) | [Video](https://vimeo.com/123442619)
+
+Galaxy has a number of display applications allowing visualization of various datasets. [IGV](https://www.broadinstitute.org/igv/)is one of the most versatile applications for looking at positional genomic data. In Galaxy you can view Interval, BED, BAM, and VCF datasets in IGV. [This screencast](https://vimeo.com/123442619) shows how to do this.
 
 
