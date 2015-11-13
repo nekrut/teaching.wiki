@@ -226,4 +226,8 @@ Year | Publication | :heavy_exclamation_mark:
 
 Galaxy has a number of display applications allowing visualization of various datasets. [IGV](https://www.broadinstitute.org/igv/)is one of the most versatile applications for looking at positional genomic data. In Galaxy you can view Interval, BED, BAM, and VCF datasets in IGV. [This screencast](https://vimeo.com/123442619) shows how to do this.
 
+| Visualization in IGV |
+|:---------------------------|
+|An IGV screenshot displaying multiple tracks from Galaxy |
+|![](https://galaxyproject.org/ngs101/igv.png)|
 
