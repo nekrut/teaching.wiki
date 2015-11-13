@@ -191,9 +191,9 @@ We support four major toolsets for processing of SAM/BAM datasets:
 
 [This video](https://vimeo.com/123113197) highlight de-duplication, filtering, and cleaning of a BAM dataset using BAMtools and Picard tools. 
 
-
- 
 ## 11. Re-sequencing | [Slides](https://speakerdeck.com/nekrut/re-sequencing-bmmb554#)
+
+Because of the efforts such as [the 1000 Genomes Project](http://www.1000genomes.org/), variant calling is one of the most developed areas of NGS analysis. Still, if you are interested in reliable finding of genetic variants it pays to understand how these approaches work. Below we provide a sampler of key publications on the subject:
 
 ### Reading
 Year | Publication | :heavy_exclamation_mark:
@@ -204,3 +204,14 @@ Year | Publication | :heavy_exclamation_mark:
 2011 | Finding disease-causal variants in a wealth of genomic data - [Cooper and Shendure] (http://www.nature.com/nrg/journal/v12/n9/pdf/nrg3046.pdf) |
 2012 | Haplotype-based variant detection from short-read sequencing - [Garrison and Marth](http://arxiv.org/pdf/1207.3907v2.pdf)
 2013 | GEMINI: Integrative Exploration of Genetic Variation and Genome Annotations - [Paila et al.](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003153)
+
+### 11.1. Non-diploid variant calling | [Video 1](https://vimeo.com/123442619) | [Video 2](https://vimeo.com/123449704) | [History 1](https://test.galaxyproject.org/u/anton/h/nond-nvc) | [History 2](https://test.galaxyproject.org/u/anton/h/nond-fb)
+
+he 1000 Genomes was focused on surveying the genetic diversity of humans - a diploid organism. Yet the majority of life on Earth is non-diploid and represented by prokaryotes, viruses and their derivatives such as our own mitochondria. In non-diploid organisms allele frequencies can range anywhere between 0 and 100% and there could be multiple (not just two) alleles per locus. The main challenge associated with non-diploid variant calling is the ability to distinguish between sequencing noise (abundant in all NGS platforms) and true low frequency variants. Some of the early attempts to do this well have been accomplished on human mitochondrial DNA although the same approaches will work equally good on viral and bacterial genomes:
+
+Year | Publication | :heavy_exclamation_mark:
+----:|:------------|:--
+2014 | Maternal age effect and severe germ-line bottleneck in the inheritance of human mitochondrial DNA - [Rebolledo-Jaramillo et al.](http://www.pnas.org/content/111/43/15474.abstract) | :heavy_exclamation_mark:
+2015 | Extensive tissue-related and allele-related mtDNA heteroplasmy suggests positive selection for somatic mutations [Li et al.](http://www.pnas.org/content/112/8/2491.abstract) | 
+
+
