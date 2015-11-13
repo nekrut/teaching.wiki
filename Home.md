@@ -114,7 +114,7 @@ You can data in Galaxy using one of five ways:
  2. [From FTP](https://vimeo.com/120972739) | The FTP mechanism allows transferring large collections of files. This is the preferred mechanism for uploading large datasets to Galaxy.
  3. [From the web](https://vimeo.com/120973708) | Upload from the web works when URL (addresses) of data files are known
  4. [From EBI short read archive)](https://vimeo.com/121187220) | This is the best way to upload published datasets deposited to EBI SRA. The problem is that not all datasets are available from EBI. #5 below explain how to deal with NCBI SRA datasets
- 5. [Fooling NCBI SRA to produce fastq on the fly](https://vimeo.com/121190377|Video NGS101-5) | A tricky but reliable way to get few datasets from NCBI SRA
+ 5. [Fooling NCBI SRA to produce fastq on the fly](https://vimeo.com/121190377) | A tricky but reliable way to get few datasets from NCBI SRA
 
 ### 8.2. Fastq manipulation and quality control | [Video](https://vimeo.com/123453134|Video NGS101-6) | [History](https://test.galaxyproject.org/u/anton/h/fastqc)
 
