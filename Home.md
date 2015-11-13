@@ -186,6 +186,7 @@ We support four major toolsets for processing of SAM/BAM datasets:
 
 | Bam manipulation in Galaxy |
 |:---------------------------|
+|Here we filter a BAM dataset based on mapping quality (#1), make sure that it is properly paired (#2), and only retain those reads that map to mitochondrial DNA (#3, `chrM`). |
 |![](https://galaxyproject.org/ngs101/bam_tweaking.png)|
 
 [This video](https://vimeo.com/123113197) highlight de-duplication, filtering, and cleaning of a BAM dataset using BAMtools and Picard tools. 
