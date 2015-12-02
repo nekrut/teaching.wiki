@@ -228,6 +228,12 @@ Galaxy has a number of display applications allowing visualization of various da
 
 | Visualization in IGV |
 |:---------------------------|
-|An IGV screenshot displaying multiple tracks from Galaxy |
+|An IGV screenshot displaying multiple tracks from Galaxy | 
 |![](https://galaxyproject.org/ngs101/igv.png)|
 
+## 12. Reference-based RNA-seq | [Slides](https://speakerdeck.com/nekrut/rna-seq-1-bmmb554#) | [Video 1](https://vimeo.com/channels/884356/128268401) | [Video 2](https://vimeo.com/channels/884356/128265982)
+
+| Reference-based RNA analysis... |
+|:---------------------------|
+|...using TopHat/Cufflinks | 
+|![](https://galaxyproject.org/ngs101/cuffProtocol.png)|
