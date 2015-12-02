@@ -233,6 +233,24 @@ Galaxy has a number of display applications allowing visualization of various da
 
 ## 12. Reference-based RNA-seq | [Slides](https://speakerdeck.com/nekrut/rna-seq-1-bmmb554#) | [Video 1](https://vimeo.com/channels/884356/128268401) | [Video 2](https://vimeo.com/channels/884356/128265982)
 
+There is a number of established strategies for performing RNA-seq analyses when the reference genome of an organism in question is available (for a recent comprehensive comparison see [an assement of spliced aligners](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html) and [an evaluation of transcript reconstruction methods]( http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2714.html).
+
+The public Galaxy instance at http://usegalaxy.org has been successfully employing [Tuxedo](http://salzberg-lab.org/software/) suite of tools for references-based RNA-seq originating from Computational Biology and Genomics Lab at Johns Hopkins. However, there are also great resources such as [Oqtans](http://oqtans.org/) developed at the Memorial Sloan-Kettering Cancer Center. Below are some of the key publications on the reference-based RNA-seq:
+
+Year | Publication | :heavy_exclamation_mark:
+----:|:------------|:--
+2009 | TopHat: discovering splice junctions with RNA-Seq - [Trapnell et al.](http://bioinformatics.oxfordjournals.org/content/25/9/1105.short) |
+2010 | Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation - [Trapnell et al.](http://nature.com/nbt/journal/v28/n5/full/nbt.1621.html) | 
+2012 | Reference guided transcriptome analaysis with TopHat and CuffLinks - [Trapnell et al.](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2012.016.html) | 
+2013 | TopHat2: accurate alignment of transcriptomes in the presence of insertions, deletions and gene fusions - [Kim et al.](http://genomebiology.com/2013/14/4/R36/abstract) | 
+2013 | Improving RNA-Seq expression estimates by correcting for fragment bias - [Roberts et al.](http://genomebiology.com/2011/12/3/R22) | 
+2013 | Systematic evaluation of spliced alignment programs for RNA-seq data - [Engström et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html) | 
+2013 | Assessment of transcript reconstruction methods for RNA-seq - [Steijger et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2714.html) |  
+2014 | Oqtans: The RNA-seq Workbench in the Cloud for Complete and Reproducible Quantitative Transcriptome Analysis - [Sreedharan et al.](http://bioinformatics.oxfordjournals.org/content/early/2014/01/10/bioinformatics.btt731.abstract) | 
+2015 | HISAT: a fast spliced aligner with low memory requirements - [Kim et al.](http://www.nature.com/nmeth/journal/vaop/ncurrent/full/nmeth.3317.html) | 
+2015 | StringTie enables improved reconstruction of a transcriptome from RNA-seq reads - [Petrea et al.](http://www.nature.com/nbt/journal/v33/n3/full/nbt.3122.html) | 
+
+
 | Reference-based RNA analysis... |
 |:---------------------------|
 |...using TopHat/Cufflinks | 
