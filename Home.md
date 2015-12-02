@@ -231,7 +231,7 @@ Galaxy has a number of display applications allowing visualization of various da
 |An IGV screenshot displaying multiple tracks from Galaxy | 
 |![](https://galaxyproject.org/ngs101/igv.png)|
 
-## 12. Reference-based RNA-seq | [Slides](https://speakerdeck.com/nekrut/rna-seq-1-bmmb554#) | [Video 1](https://vimeo.com/channels/884356/128268401) | [Video 2](https://vimeo.com/channels/884356/128265982)
+## 12. Reference-based RNA-seq | [Slides](https://speakerdeck.com/nekrut/rna-seq-1-bmmb554#) 
 
 There is a number of established strategies for performing RNA-seq analyses when the reference genome of an organism in question is available (for a recent comprehensive comparison see [an assement of spliced aligners](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html) and [an evaluation of transcript reconstruction methods]( http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2714.html).
 
@@ -240,18 +240,33 @@ The public Galaxy instance at http://usegalaxy.org has been successfully employi
 Year | Publication | :heavy_exclamation_mark:
 ----:|:------------|:--
 2009 | TopHat: discovering splice junctions with RNA-Seq - [Trapnell et al.](http://bioinformatics.oxfordjournals.org/content/25/9/1105.short) |
-2010 | Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation - [Trapnell et al.](http://nature.com/nbt/journal/v28/n5/full/nbt.1621.html) | 
+2010 | Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation - [Trapnell et al.](http://nature.com/nbt/journal/v28/n5/full/nbt.1621.html) | :heavy_exclamation_mark:
 2012 | Reference guided transcriptome analaysis with TopHat and CuffLinks - [Trapnell et al.](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2012.016.html) | 
 2013 | TopHat2: accurate alignment of transcriptomes in the presence of insertions, deletions and gene fusions - [Kim et al.](http://genomebiology.com/2013/14/4/R36/abstract) | 
 2013 | Improving RNA-Seq expression estimates by correcting for fragment bias - [Roberts et al.](http://genomebiology.com/2011/12/3/R22) | 
-2013 | Systematic evaluation of spliced alignment programs for RNA-seq data - [Engström et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html) | 
-2013 | Assessment of transcript reconstruction methods for RNA-seq - [Steijger et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2714.html) |  
+2013 | Systematic evaluation of spliced alignment programs for RNA-seq data - [Engström et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2722.html) | :heavy_exclamation_mark:
+2013 | Assessment of transcript reconstruction methods for RNA-seq - [Steijger et al.](http://www.nature.com/nmeth/journal/v10/n12/full/nmeth.2714.html) |  :heavy_exclamation_mark:
 2014 | Oqtans: The RNA-seq Workbench in the Cloud for Complete and Reproducible Quantitative Transcriptome Analysis - [Sreedharan et al.](http://bioinformatics.oxfordjournals.org/content/early/2014/01/10/bioinformatics.btt731.abstract) | 
 2015 | HISAT: a fast spliced aligner with low memory requirements - [Kim et al.](http://www.nature.com/nmeth/journal/vaop/ncurrent/full/nmeth.3317.html) | 
 2015 | StringTie enables improved reconstruction of a transcriptome from RNA-seq reads - [Petrea et al.](http://www.nature.com/nbt/journal/v33/n3/full/nbt.3122.html) | 
-
 
 | Reference-based RNA analysis... |
 |:---------------------------|
 |...using TopHat/Cufflinks | 
 |![](https://galaxyproject.org/ngs101/cuffProtocol.png)|
+
+
+### 12.0. Getting data and mapping to the reference | [Video](https://vimeo.com/channels/884356/128268401)
+
+In this tutorial we are repeating the steps of a typical RNA-seq analysis described by Trapnell et al. ([2012](http://www.nature.com/nprot/journal/v7/n3/full/nprot.2012.016.html)) with one little exception: we have created a set of smaller input files to make this tutorial faster. These data can be accessed [here](https://usegalaxy.org/u/aun1/h/rna-seq-tutorial-data) as a Galaxy history. Simply click **import history** and use it as a starting point of your analysis.
+
+This analysis begins by uploading an annotation file from the [UCSC Table Browser](https://genome.ucsc.edu/cgi-bin/hgTables) and using it as a set of reference gene annotations. The data corresponds to two experimental conditions - Condition 1 and Condition 2 - each containing three replicates. In turn each replicate was sequenced as a mate-pair library and so has two associated datasets: forward and reverse. Thus (2 conditions) x (3 replicates) x (forward and reverse reads) = 2 x 3 x 2 = 12 datasets. We begin by using new Galaxy functionality - dataset collections - to bundle datasets into two collections: one corresponding to condition 1 and the other to condition 2. We then map the reads in each collection against **dm3** version of Drosophila melanogaster genome using TopHat2. This generates (among other outputs) BAM outputs containing mapped reads.
+
+### 12.1. Reconstructing transcripts | [Video](https://vimeo.com/channels/884356/128265982)
+
+Reads mapped by TopHat are then used as input to CuffLinks - a tool that performs transcript reconstruction and quantification. This is done individually for every replicate (although because our data is bundled in collections this is a painless exercise). Once transcript reconstruction is finished we combine transcript model from all replicates and conditions into a single transcriptome using CuffMerge. Finally, we perform differential expression analysis with CuffDiff using the combined transcriptome and read mapping data.
+
+### 12.2. Finding differentially expressed transcripts | [Video](https://vimeo.com/channels/884356/128265982)
+
+Galaxy version of CuffDiff used in the previous step produces a database. Using Extract CuffDiff data and Filter tools we retrieve a list of differentially expressed genes and visualize expression level for transcripts of one such gene using CummerBund.
+
