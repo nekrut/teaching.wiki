@@ -276,6 +276,9 @@ You are provided with a single sample from [Rebolledo-Jaramillo et al. 2014](htt
 
 ### Use Galaxy to:
 
+0. Upload these two datasets: 
+  - [forward reads](http://www.bx.psu.edu/~boris/bmmb554/bmmb554_1.fq.gz)
+  - [reverse reads](http://www.bx.psu.edu/~boris/bmmb554/bmmb554_2.fq.gz)
 1. QC the fastq files
 2. Align the reads with BWA-Mem. Use `hg38` genome build. 
 3. Mark duplicates and mark split alignments as secondary.
