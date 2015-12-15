@@ -282,9 +282,9 @@ You are provided with a single sample from [Rebolledo-Jaramillo et al. 2014](htt
 1. QC the fastq files with FastQC (see [8.2](https://github.com/nekrut/teaching/wiki#82-fastq-manipulation-and-quality-control--video--history))
 2. Align the reads with BWA-Mem. Use `hg38` genome build (see [9](https://github.com/nekrut/teaching/wiki#9-mapping-your-data)].
 3. Mark duplicates and mark split alignments as secondary (use **NGS: Picard** -> `MarkDuplicates`).
-4. Select high quality alignments (filter BAM file to retain alignments with mapping quality above or equal to 20. Use **NGS: BAM Tools** -> `Filter`).
-5. Identify the high quality heteroplamic site (Use NGS: **Variant Analysis** -> `Naive Variant Caller` and `Variant Annotator`
-6. Use IGV to get a screenshot of the site.
+4. Select high quality alignments (filter BAM file to retain alignments with mapping quality above or equal to 20. Use **NGS: BAM Tools** -> `Filter`). Also see [10.2](https://github.com/nekrut/teaching/wiki#102-bam-manipulation--video--history).
+5. Identify the high quality heteroplamic site (Use NGS: **Variant Analysis** -> `Naive Variant Caller` and `Variant Annotator`). Also see [11.1](https://github.com/nekrut/teaching/wiki#111-non-diploid-variant-calling--video-1--video-2--history-1--history-2).
+6. Use IGV to get a screenshot of the site (see [11.2](https://github.com/nekrut/teaching/wiki#112-visualizing-multiple-datasets-in-integrated-genome-viewer-igv--video)).
 
 ### Provide us with:
 
