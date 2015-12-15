@@ -270,3 +270,21 @@ Reads mapped by TopHat are then used as input to CuffLinks - a tool that perform
 
 Galaxy version of CuffDiff used in the previous step produces a database. Using Extract CuffDiff data and Filter tools we retrieve a list of differentially expressed genes and visualize expression level for transcripts of one such gene using CummerBund.
 
+## Final Exam
+
+You are provided with a single sample from [Rebolledo-Jaramillo et al. 2014](http://www.pnas.org/content/111/43/15474.abstract). Your goal is to identify a single heteroplasmic site in this sample. Gather ideas from the paper. 
+
+### Use Galaxy to:
+
+1. QC the fastq files
+2. Align the reads with BWA-Mem. Use `hg38` genome build. 
+3. Mark duplicates and mark split alignments as secondary.
+4. Select high quality alignments
+5. Identify the high quality heteroplamic site
+6. Use IGV to get a screenshot of the site.
+
+### Provide us with:
+
+1. Your Galaxy history
+2. The IGV screenshot centered on the site
+3. Additional comments on what you did, and you observed. 
