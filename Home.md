@@ -274,16 +274,16 @@ Galaxy version of CuffDiff used in the previous step produces a database. Using 
 
 You are provided with a single sample from [Rebolledo-Jaramillo et al. 2014](http://www.pnas.org/content/111/43/15474.abstract). Your goal is to identify a single heteroplasmic site in this sample. Gather ideas from the paper. 
 
-### Use Galaxy to:
+### Use [Galaxy](http://usegalaxy.org) to:
 
-0. Upload these two datasets: 
+0. Upload these two datasets (see [8.1](https://github.com/nekrut/teaching/wiki#81-getting-data-in)): 
   - [forward reads](http://www.bx.psu.edu/~boris/bmmb554/bmmb554_1.fq.gz)
   - [reverse reads](http://www.bx.psu.edu/~boris/bmmb554/bmmb554_2.fq.gz)
-1. QC the fastq files
-2. Align the reads with BWA-Mem. Use `hg38` genome build. 
-3. Mark duplicates and mark split alignments as secondary.
-4. Select high quality alignments
-5. Identify the high quality heteroplamic site
+1. QC the fastq files with FastQC (see [8.2](https://github.com/nekrut/teaching/wiki#82-fastq-manipulation-and-quality-control--video--history))
+2. Align the reads with BWA-Mem. Use `hg38` genome build (see [9](https://github.com/nekrut/teaching/wiki#9-mapping-your-data)].
+3. Mark duplicates and mark split alignments as secondary (use **NGS: Picard** -> `MarkDuplicates`).
+4. Select high quality alignments (filter BAM file to retain alignments with mapping quality above or equal to 20. Use **NGS: BAM Tools** -> `Filter`).
+5. Identify the high quality heteroplamic site (Use NGS: **Variant Analysis** -> `Naive Variant Caller` and `Variant Annotator`
 6. Use IGV to get a screenshot of the site.
 
 ### Provide us with:
